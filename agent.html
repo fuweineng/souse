@@ -334,7 +334,7 @@ footer{border-top:1px solid var(--line);padding:34px 0 46px;color:var(--dim);fon
           <fieldset class="pgroup">
             <legend>水电表</legend>
             <div class="pradios">
-              <label class="pradio"><input type="radio" name="meter" value="yunmu"><span>云沐</span></label>
+              <label class="pradio"><input type="radio" name="meter" value="meter"><span>有</span></label>
               <label class="pradio"><input type="radio" name="meter" value="none"><span>没有</span></label>
             </div>
           </fieldset>
@@ -502,7 +502,7 @@ footer{border-top:1px solid var(--line);padding:34px 0 46px;color:var(--dim);fon
     <!-- 4 -->
     <div class="step">
       <div class="step-h"><span class="step-n">STEP 4</span><h2>初始化与备份</h2></div>
-      <p>登录后按向导建楼栋/房间；有海康门禁、爱快/MikroTik 路由、云沐水电表就填凭据，没有就跳过，收租和账单不受影响。</p>
+      <p>登录后按向导建楼栋/房间；有海康门禁、爱快/MikroTik 路由、水电表就填凭据，没有就跳过，收租和账单不受影响。</p>
       <div class="term">
         <div class="bar"><i></i><i></i><i></i><span>bash — backup</span></div>
 <pre><span class="c"># 立即做一份手动备份</span>
@@ -635,7 +635,7 @@ souse.example.com {
   var LABEL={
     door:{hikvision:'海康门禁'},
     net:{ikuai:'爱快路由',mikrotik:'MikroTik 路由',tplink:'TP-Link 路由'},
-    meter:{yunmu:'云沐水电表'},
+    meter:{meter:'水电表'},
     cam:{dahua:'大华监控'}
   };
 
